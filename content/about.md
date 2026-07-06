@@ -6,7 +6,7 @@ aliases = ["about-me", "skills"]
 author = "dark_nuance"
 +++
 
-My name is Samuel Rodrigues (dark_nuance), and I'm an apprentice sysadmin. I was born just north of Miami, Florida (USA) to a brazilian family. I enjoy minimalism, efficient tools, and learning by actually breaking and fixing things.
+My name is Samuel Rodrigues (dark_nuance), and I'm an aspiring Linux sysadmin. I was born just north of Miami, Florida (USA) to a brazilian family. I enjoy minimalism, efficient tools, and learning by actually breaking and fixing things.
 
 I'm a highschool graduate, but plan on becoming a certified administrator.
 Some of the skills I have include:
@@ -21,10 +21,10 @@ Some of the skills I have include:
 Additionally I'm actively working towards new skills which include:
 - Ansible
 - Prometheus/Grafana
-- RHEL
+- RHEL family
 - Bash
 - Python
-- insert-mainstream-professional-stack-here
+- Further skills TBD
 
 I'm also bilingual. I speak english and portuguese fluently, and I'm learning spanish.
 
@@ -38,4 +38,4 @@ My favorite games:
 
 
 ### About this site
-I configured everything here from scratch using a DigitalOcean VPS running Ubuntu LTS, Nginx, Cloudflare DNS, and [this Hugo theme](https://github.com/luizdepra/hugo-coder) by fellow brazilian Luiz de Prá.
+I configured everything here from scratch using a DigitalOcean VPS running Ubuntu LTS, Nginx, Cloudflare DNS, and [this Hugo theme](https://github.com/luizdepra/hugo-coder) by Luiz de Prá.

@@ -1,4 +1,4 @@
-baseURL = "https://www.samuelrodrigues.com"
+baseURL = "https://www.samuelrodrigues.com/"
 title = "Samuel Rodrigues"
 theme = "hugo-coder"
 languageCode = "en"

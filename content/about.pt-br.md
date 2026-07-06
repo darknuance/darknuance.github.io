@@ -24,7 +24,7 @@ Além disso, estou trabalhando ativamente para desenvolver novos conhecimentos, 
 - RHEL
 - Bash
 - Python
-- insira-stack-profissional-mainstream-aqui
+- Outros conhecimentos TBD
 
 Também sou bilíngue. Falo inglês e português com fluência, e estou aprendendo espanhol.
 
@@ -38,4 +38,4 @@ Meus jogos favoritos:
 
 
 ### Sobre este site
-Configurei tudo aqui do zero usando um VPS da DigitalOcean rodando Ubuntu LTS, Nginx, Cloudflare DNS e [este tema Hugo](https://github.com/luizdepra/hugo-coder), criado pelo conterrâneo brasileiro Luiz de Prá.
+Configurei tudo aqui do zero usando um VPS da DigitalOcean rodando Ubuntu LTS, Nginx, Cloudflare DNS e [este tema Hugo](https://github.com/luizdepra/hugo-coder), criado por Luiz de Prá.

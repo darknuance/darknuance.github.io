@@ -3,7 +3,7 @@ title = "Projects"
 slug = "projects"
 +++
 
-I focus on projects that solve real world problems or deepen my knowledge of Linux, infrastructure, and development workflow. Each project includes source links and a detailed technical write-up.
+I focus on projects that solve real world problems or deepen my knowledge of Linux, infrastructure, and development workflow. Each project includes source links and a detailed technical write-up:
 
 1. Linux Website Infrastructure ([blog post]({{< relref "posts/project-web-infrastructure.md" >}}))
 
