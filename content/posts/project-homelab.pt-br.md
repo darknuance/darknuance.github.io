@@ -74,9 +74,7 @@ Este é o fluxo de trabalho básico:
 - Para atualizar, primeiro garanto que o container esteja parado com `docker compose down`, depois executo `docker compose pull` e inicio novamente.
 
 Depois disso, tudo o que faltava era configurar o Jellyfin e o Crafty do jeito que eu queria. Criei um usuário no Jellyfin, adicionei bibliotecas e testei algumas mídias.
-Para o Minecraft, porém, ainda havia algumas configurações a serem feitas.
-
-Abri novamente o painel do meu roteador e fiz o encaminhamento da porta 25565, para que as pessoas pudessem se conectar diretamente ao IP público do meu servidor. Serviços como o [PlayitGG](https://playit.gg/) existiam e permitiam fazer proxy reverso, mas adicionavam latência extra devido aos saltos adicionais entre o usuário e o host. Também havia outro problema: o IP público do meu servidor era dinâmico e mudava periodicamente.
+Para o Minecraft, abri novamente o painel do meu roteador e fiz o encaminhamento da porta 25565, para que as pessoas pudessem se conectar diretamente ao IP público do meu servidor. Serviços como o [PlayitGG](https://playit.gg/) existem e permitem fazer um proxy reverso, mas adicionam latência extra devido aos saltos adicionais entre o usuário e o host. Também havia outro problema: o IP público do meu servidor era dinâmico e mudava periodicamente.
 
 Então, esta foi a solução:
 

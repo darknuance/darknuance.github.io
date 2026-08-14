@@ -4,5 +4,6 @@ slug = "contact"
 +++
 
 I'm hesitant to include my actual email here right now, but I can be reached at:
-- [github](https://github.com/darknuance)
-- discord: @dark_nuance
+- [Github](https://github.com/darknuance)
+- Discord: @dark_nuance
+- Or just through LinkedIn in the main page.

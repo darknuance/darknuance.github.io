@@ -73,9 +73,7 @@ Here's the basic workflow:
 - For updating, I make sure the container is stopped with `docker compose down`, then `docker compose pull` and run it again.
 
 Now all there was left to do was configure Jellyfin and Crafty to my liking. I created a user in Jellyfin, added libraries, and tested media.
-For Minecraft though, there was still some configuration left to do.
-
-I opened my router's dashboard again and forwarded the port 25565, so that people could connect to my server's public IP directly. Services like [PlayitGG](https://playit.gg/) existed which allowed for reverse proxying, but they added extra latency due to additional hops between the user and the host. There was also another problem: my server's public IP was dynamic, and would periodically change.
+For Minecraft, I opened my router's dashboard again and forwarded the port 25565, so that people could connect to my server's public IP directly. Services like [PlayitGG](https://playit.gg/) exist which allow for reverse proxying, but they add extra latency due to additional hops between the user and the host. There was also another problem: my server's public IP was dynamic, and would periodically change.
 
 So here is the fix:
 - I took another domain I had lying around on Hostinger

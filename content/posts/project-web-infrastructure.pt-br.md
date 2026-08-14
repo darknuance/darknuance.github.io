@@ -27,8 +27,7 @@ na verificação da minha identidade. Acabei ficando com a DigitalOcean, já que
 No geral funciona bem e o painel deles é fácil de operar.
 
 ### Protegendo meu host
-Quando eu já tinha uma VPS, era hora de escolher o servidor. Escolhi Ubuntu 24.04 LTS, já que o 26.04 ainda não tinha recebido o primeiro point release, e para minhas necessidades pessoais,
-Ubuntu pareceu a escolha lógica.
+Depois que eu já tinha um VPS, o Ubuntu me pareceu a escolha lógica. Escolhi o 24.04, já que o 26.04 ainda não tinha recebido o primeiro point release, e eu não estava disposto a arriscar problemas de estabilidade, especialmente por causa do recém-chegado kernel 7.0.
 
 A primeira coisa que fiz foi instalar atualizações, e alterar o hostname para incluir meu domínio.
 Depois, adicionei um usuário não-root com `adduser` , e dei permissões sudo para ele com `usermod -aG sudo`.
