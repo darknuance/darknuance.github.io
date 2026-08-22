@@ -1,2 +1,6 @@
 This is my personal portfolio/blog site base, made with [this Hugo theme](https://github.com/luizdepra/hugo-coder).
-It showcases basic info about me, and will house my blog posts, youtube videos, and personal portfolio projects.
+It is used to showcase:
+- Info about me
+- Blog posts
+- Projects
+And I also use it to exercise my Linux skills themselves.
