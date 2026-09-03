@@ -3,7 +3,8 @@ title = "Contato"
 slug = "contact"
 +++
 
-Estou hesitante em incluir meu e-mail real aqui por enquanto, mas posso ser contatado por:
+Me contate por:
+
+- contact@samuelrodrigues.com
 - [Github](https://github.com/darknuance)
-- Discord: @dark_nuance
-- Ou simplesmente através do LinkedIn na página principal.
+- [LinkedIn](https://www.linkedin.com/in/samuel-rodrigues-62439b387/)

@@ -6,7 +6,7 @@ aliases = ["sobre-mim", "conhecimentos"]
 author = "dark_nuance"
 +++
 
-Meu nome é Samuel Rodrigues (dark_nuance), e sou um aprendiz de sysadmin. Nasci um pouco ao norte de Miami, Flórida (EUA), em uma família brasileira. Gosto de minimalismo, ferramentas eficientes e de aprender quebrando e consertando coisas na prática.
+Meu nome é Samuel Rodrigues (dark_nuance), e sou um aspirante de Engenharia Cloud. Nasci um pouco ao norte de Miami, Flórida (EUA), em uma família brasileira. Gosto de minimalismo, ferramentas eficientes e de aprender quebrando e consertando coisas na prática.
 
 Concluí o ensino médio, e atualmente estou aprimorando meus conhecimentos.
 Alguns destes conhecimentos incluem:
@@ -18,15 +18,7 @@ Alguns destes conhecimentos incluem:
 - DaVinci Resolve
 - Kuula360 Tours Virtuais
 
-Além disso, estou trabalhando ativamente para desenvolver novos conhecimentos, que incluem:
-- Ansible
-- Prometheus/Grafana
-- RHEL
-- Bash
-- Python
-- C
-
-Também sou bilíngue. Falo inglês e português com fluência, e estou aprendendo espanhol.
+Também sou bilíngue, fluente em Inglês e Português.
 
 E claro, não posso terminar a página sem mencionar que sou um grande gamer...
 

@@ -8,7 +8,7 @@ tags = [
     "nginx",
     "cloudflare",
     "ubuntu",
-	 "hugo",
+	"hugo",
 ]
 +++
 
@@ -39,7 +39,7 @@ Cloudflare foi a escolha óbvia aqui porque o plano gratuito deles é notavelmen
 Criei um registro A para o endereço IPv4 do meu servidor, um registro AAAA para o IPv6, e um CNAME para [www.samuelrodrigues.com](http://www.samuelrodrigues.com), ativando o proxy para os três.
 
 ## Fazendo o Nginx funcionar com SSL
-Esta foi uma das partes em que tive mais dificuldade. Consegui eventualmente entender através de um [post-guia da DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-host-a-website-using-cloudflare-and-nginx-on-ubuntu-22-04) e da [documentação](https://developers.cloudflare.com/ssl/origin-configuration/origin-ca/) da Cloudflare.
+Esta foi uma das partes em que tive mais dificuldade. Consegui eventualmente entender tudo através de um [post-guia da DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-host-a-website-using-cloudflare-and-nginx-on-ubuntu-22-04) e da [documentação](https://developers.cloudflare.com/ssl/origin-configuration/origin-ca/) da Cloudflare.
 Basicamente, uma configuração do Nginx com o domínio como nome precisa ser criada dentro de `/etc/nginx/sites-available/`, e ter um link simbólico para `/etc/nginx/sites-enabled/`.
 Dentro, a sintaxe será algo parecido com isto:
 ```

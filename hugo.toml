@@ -19,7 +19,7 @@ noClasses = false
 
 [markup.goldmark]
 [markup.goldmark.renderer]
-unsafe = true
+unsafe = false
 
 [params]
 author = "Samuel Rodrigues"
@@ -27,7 +27,7 @@ author = "Samuel Rodrigues"
 description = "Samuel Rodrigues's personal website"
 keywords = "blog,portfolio,personal"
 info = ["Student", "Aspiring Cloud Engineer"]
-avatarURL = "images/musashi_pfp.jpg"
+avatarURL = "images/sam_pfp.png"
 #gravatar = "john.doe@example.com"
 dateFormat = "January 2, 2006"
 since = 2026
@@ -213,7 +213,7 @@ title = "Samuel Rodrigues"
 [languages.pt-br.params]
 author = "Samuel Rodrigues"
 info = ["Estudante", "Aspirante a Engenharia Cloud"]
-description = "Sítio pessoal de Samuel Rodrigues"
+description = "Site pessoal de Samuel Rodrigues"
 keywords = "blog,admin,pessoal"
 
 [[languages.pt-br.menu.main]]

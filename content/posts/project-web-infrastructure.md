@@ -38,7 +38,7 @@ Cloudflare was the obvious choice here because their free tier is remarkably gen
 I created an A record for my server's IPv4 address, an AAAA record for the IPv6, and a CNAME for www.samuelrodrigues.com, enabling proxying for all three.
 
 ### Making Nginx work with SSL
-This was one of the parts where I had more trouble. I was able to eventually figure out through a [DigitalOcean guide post](https://www.digitalocean.com/community/tutorials/how-to-host-a-website-using-cloudflare-and-nginx-on-ubuntu-22-04) and Cloudflare's [documentation](https://developers.cloudflare.com/ssl/origin-configuration/origin-ca/).
+This was one of the parts where I had more trouble. I was able to eventually figure it out through a [DigitalOcean guide post](https://www.digitalocean.com/community/tutorials/how-to-host-a-website-using-cloudflare-and-nginx-on-ubuntu-22-04) and Cloudflare's [documentation](https://developers.cloudflare.com/ssl/origin-configuration/origin-ca/).
 Basically, an Nginx config with the domain as the name, has to be created inside `/etc/nginx/sites-available/`, and have a syslink to `/etc/nginx/sites-enabled/`.
 Inside, the syntax will look something like this:
 ```

@@ -3,7 +3,8 @@ title = "Contact"
 slug = "contact"
 +++
 
-I'm hesitant to include my actual email here right now, but I can be reached at:
+Contact me at:
+
+- contact@samuelrodrigues.com
 - [Github](https://github.com/darknuance)
-- Discord: @dark_nuance
-- Or just through LinkedIn in the main page.
+- [LinkedIn](https://www.linkedin.com/in/samuel-rodrigues-62439b387/)
