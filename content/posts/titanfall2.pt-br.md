@@ -1,8 +1,8 @@
 +++
-authors = ["Samuel Rodrigues (dark_nuance)"]
-title = "Porquê eu gosto tanto do Titanfall 2"
+authors = ["Samuel Rodrigues"]
+title = "Por que eu gosto tanto do Titanfall 2"
 date = "2026-08-27"
-description = "The game that set my personal bar for shooters"
+description = "O jogo que definiu meu padrão pessoal para shooters"
 tags = [
     "gaming",
     "fps",
@@ -46,7 +46,7 @@ Sim, você leu certo. Titanfall 2 roda em um descendente distante da Source. Ago
 E o jogo roda bem na maior parte do tempo, especialmente considerando o nível de detalhe que ele consegue renderizar. Eles tiveram que fazer algumas concessões em certas coisas, como deixar o áudio sem compressão pra economizar ciclos de CPU, o que por sua vez deixa o tamanho dos arquivos enorme XD. As distâncias de renderização também não são ótimas. Apex Legends especialmente teve que fazer concessões com resolução dinâmica nos consoles.
 
 Mas tem algo de especial na atmosfera desses jogos, mesmo que você não consiga identificar exatamente o quê. Uma coisa que provavelmente contribui pra isso é o processo pelo qual eles modelaram os pilotos e titãs: kit-bashing.
-O diretor de arte Joel explica isso no canal do jogo no youtube, mas basicamente: fazer modelos em miniatura na vida real dá a eles um visual autêntico e assimétrico.
+O diretor de arte Joel [explica isso no canal do jogo no youtube](https://www.youtube.com/watch?v=zs41dFUx0Po), mas basicamente: fazer modelos em miniatura na vida real dá a eles um visual autêntico e assimétrico.
 De todos os jogos que já joguei, Titanfall tem alguns dos meus soldados e maquinários favoritos visualmente.
 
 No geral, acho que Titanfall 2 provavelmente é o FPS mais subestimado dos últimos 20 anos, e é um pouco doloroso falar sobre ele considerando o que aconteceu com ele vs. quanto potencial ele tem (ou tinha).

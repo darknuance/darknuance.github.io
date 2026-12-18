@@ -1,5 +1,5 @@
 +++
-authors = ["Samuel Rodrigues (dark_nuance)"]
+authors = ["Samuel Rodrigues"]
 title = "Laptop Homelab"
 date = "2026-06-30"
 description = "How I created a home server for free"
@@ -8,19 +8,19 @@ tags = [
     "homelab",
     "docker",
     "debian",
-	"self-host",
+    "self-host",
 ]
 +++
 
 
-### Part 1: Hardware & Setup
+## Part 1: Hardware & Setup
 For my second project I'll showcase my homelab. It uses my old gaming laptop that was lying around, which prompted me to give it a new purpose.
 
 It is a bit old by today's standards, but it still has some modest specs:
 - CPU: Intel Core i5-10300H 4.5GHz
-- RAM: 16Gb DDR4 2933MHz
-- Disk 1: NVMe SSD 240Gb
-- Disk 2: Mounted External 1Tb HDD
+- RAM: 16GB DDR4 2933MHz
+- Disk 1: NVMe SSD 240GB
+- Disk 2: Mounted External 1TB HDD
 - Nvidia GTX 1650 Ti (although I'm not using it here)
 
 ...and is more than enough for running software like Jellyfin, Samba, and Minecraft.
@@ -40,13 +40,13 @@ The Debian installation is different from Ubuntu, and you have to pay attention 
 
 After that I made sure the laptop's local IP was properly reserved in the router's DHCP, and that I could log in with OpenSSH installed.
 
-The first thing I did was to mount my external 1Tb hard drive, which I was going to use for Jellyfin. Then, I updated the system's packages and got around to installing software.
+The first thing I did was to mount my external 1TB hard drive, which I was going to use for Jellyfin. Then, I updated the system's packages and got around to installing software.
 I also set `HandleLidSwitch=ignore` inside `/etc/systemd/logind.conf` which again prevents laptop sleep when the lid is closed.
 
 
 ![Debian in all its glory](/images/homelab/deb_fastfetch.jpg)
 Debian in all its glory.
-### Part 2: Software & Configuration
+## Part 2: Software & Configuration
 Here is a basic list of the software I installed:
 - Samba (for creating network volumes)
 - Docker Engine (from their own repo)
@@ -63,7 +63,7 @@ Cockpit also allows me to have a panel where I can easily manage updates, check 
 Let's quickly go over Samba: in the config file, I added the external drive from `/mnt` and configured the SMB share's name and path. Then, other devices in network can simply mount a network drive using the server's private IP and their file manager will show a new storage drive they can store files on. Very useful for example when I'm editing videos, and need to quickly show a pre-render to someone.
 It also allows me to easily add media to Jellyfin since I've mounted the media storage within the SMB path!
 
-### Part 3: Docker
+## Part 3: Docker
 Now, what about Jellyfin & Crafty? Instead of installing them bare-metal, I went with their official docker images.
 
 Here's the basic workflow:

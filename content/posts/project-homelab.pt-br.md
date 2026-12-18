@@ -1,5 +1,5 @@
 +++
-authors = ["Samuel Rodrigues (dark_nuance)"]
+authors = ["Samuel Rodrigues"]
 title = "Homelab com Notebook"
 date = "2026-06-30"
 description = "Como eu criei um servidor doméstico sem gastar nada"
@@ -8,19 +8,19 @@ tags = [
     "homelab",
     "docker",
     "debian",
-	"self-host",
+    "self-host",
 ]
 +++
 
 
-### Parte 1: Hardware & Configuração
+## Parte 1: Hardware & Configuração
 Para o meu segundo projeto, vou mostrar meu homelab. Ele usa meu antigo notebook gamer que estava parado, o que me levou a dar uma nova utilidade para ele.
 
 Ele já é um pouco antigo pelos padrões de hoje, mas ainda tem especificações razoáveis:
 - CPU: Intel Core i5-10300H 4.5GHz
-- RAM: 16Gb DDR4 2933MHz
-- Disco 1: SSD NVMe de 240Gb
-- Disco 2: HDD externo de 1Tb montado
+- RAM: 16GB DDR4 2933MHz
+- Disco 1: SSD NVMe de 240GB
+- Disco 2: HDD externo de 1TB montado
 - Nvidia GTX 1650 Ti (embora eu não esteja usando ela aqui)
 
 ...e é mais do que suficiente para rodar softwares como Jellyfin, Samba e Minecraft.
@@ -41,13 +41,13 @@ A instalação do Debian é diferente da do Ubuntu, e você precisa prestar aten
 
 Depois disso, garanti que o IP local do notebook estivesse devidamente reservado no DHCP do roteador e que eu conseguisse fazer login com o OpenSSH instalado.
 
-A primeira coisa que fiz foi montar meu HD externo de 1Tb, que eu usaria para o Jellyfin. Depois, atualizei os pacotes do sistema e parti para a instalação dos softwares.
+A primeira coisa que fiz foi montar meu HD externo de 1TB, que eu usaria para o Jellyfin. Depois, atualizei os pacotes do sistema e parti para a instalação dos softwares.
 Também defini `HandleLidSwitch=ignore` dentro de `/etc/systemd/logind.conf`, o que, novamente, impede que o notebook entre em suspensão quando a tampa é fechada.
 
 ![Debian em toda a sua glória](/images/homelab/deb_fastfetch.jpg)
 Debian em toda a sua glória.
 
-### Parte 2: Software & Configuração
+## Parte 2: Software & Configuração
 Aqui está uma lista básica dos softwares que instalei:
 - Samba (para criar volumes de rede)
 - Docker Engine (a partir do repositório oficial deles)
@@ -64,7 +64,7 @@ O Cockpit também me dá acesso a um painel onde consigo gerenciar atualizaçõe
 Vamos passar rapidamente pelo Samba: no arquivo de configuração, adicionei o disco externo a partir de `/mnt` e configurei o nome e o caminho do compartilhamento SMB. Depois disso, outros dispositivos na rede podem simplesmente montar uma unidade de rede usando o IP privado do servidor, e o gerenciador de arquivos deles exibirá uma nova unidade de armazenamento onde poderão guardar arquivos. Isso é muito útil, por exemplo, quando estou editando vídeos e preciso mostrar rapidamente uma pré-renderização para alguém.
 Também me permite adicionar mídia ao Jellyfin com facilidade, já que montei o armazenamento de mídia dentro do caminho SMB!
 
-### Parte 3: Docker
+## Parte 3: Docker
 Agora, e quanto ao Jellyfin & Crafty? Em vez de instalá-los diretamente no sistema, optei pelas imagens Docker oficiais de ambos.
 
 Este é o fluxo de trabalho básico:

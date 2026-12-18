@@ -1,5 +1,5 @@
 +++
-authors = ["Samuel Rodrigues (dark_nuance)"]
+authors = ["Samuel Rodrigues"]
 title = "Why I like Titanfall 2 so much"
 date = "2026-08-27"
 description = "The game that set my personal bar for shooters"
