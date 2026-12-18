@@ -1,6 +1,6 @@
 +++
 authors = ["Samuel Rodrigues (dark_nuance)"]
-title = "Portfolio Project: Website infrastructure"
+title = "Self-Hosted Website"
 date = "2026-06-27"
 description = "How I created this website"
 tags = [

@@ -1,6 +1,6 @@
 +++
 authors = ["Samuel Rodrigues (dark_nuance)"]
-title = "Portfolio Project: Laptop Homelab"
+title = "Laptop Homelab"
 date = "2026-06-30"
 description = "How I created a home server for free"
 tags = [

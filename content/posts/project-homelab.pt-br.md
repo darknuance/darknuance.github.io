@@ -1,6 +1,6 @@
 +++
 authors = ["Samuel Rodrigues (dark_nuance)"]
-title = "Projeto de Portfólio: Homelab com Notebook"
+title = "Homelab com Notebook"
 date = "2026-06-30"
 description = "Como eu criei um servidor doméstico sem gastar nada"
 tags = [
