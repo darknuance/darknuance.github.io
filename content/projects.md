@@ -13,8 +13,6 @@ My previous self-hosted static website deployed on Ubuntu:
 - Reverse proxied with Nginx
 - Cloudflare DNS + TLS
 
-Links: [backend config](https://github.com/darknuance/sam-portfolio-config)
-
 ## Homelab Setup ([blog post]({{< relref "posts/project-homelab.md" >}}))
 
 My previous server for home use built with Debian from a gaming laptop:
@@ -24,4 +22,4 @@ My previous server for home use built with Debian from a gaming laptop:
 - Cockpit for web dashboard admin
 - Tailscale for secure access from outside the LAN
 
-Links: [docker compose files](https://github.com/darknuance/sam-homeserver-compose)
+Links: [docker compose files](https://github.com/darknuance/homeserver-compose)

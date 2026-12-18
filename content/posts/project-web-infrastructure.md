@@ -27,9 +27,8 @@ Overall it works well and their panel is easy to operate.
 ## Securing my host
 Once I had a VPS, Ubuntu seemed like the logical choice. I went with 24.04 LTS, as 26.04 hadn't received the first point release yet, and I wasn't willing to risk stability issues, especially because of the brand new kernel 7.0.
 
-	
 The first thing I did was install updates, and change the hostname to include my domain.
-Then, I added a non-root user with `adduser` , and gave it sudo permissions with `usermod -aG sudo`.
+Then, I added a non-root user with `adduser`, and gave it sudo permissions with `usermod -aG sudo`.
 Lastly, I tweaked `/etc/ssh/sshd_config` to disable root login, as well as force SSH key-based auth.
 
 ## Adding Cloudflare DNS

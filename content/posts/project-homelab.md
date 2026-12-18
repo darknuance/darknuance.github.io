@@ -46,6 +46,7 @@ I also set `HandleLidSwitch=ignore` inside `/etc/systemd/logind.conf` which agai
 
 ![Debian in all its glory](/images/homelab/deb_fastfetch.jpg)
 Debian in all its glory.
+
 ## Part 2: Software & Configuration
 Here is a basic list of the software I installed:
 - Samba (for creating network volumes)

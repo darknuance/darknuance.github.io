@@ -22,7 +22,7 @@ Eu tenho outro projeto em que reaproveito meu antigo laptop gamer como um homela
 Eu sabia que, para um site voltado ao público, eu queria algo isolado e mais confiável do que um dispositivo doméstico (que depende da estabilidade da minha eletricidade e conexão de internet),
 então decidi usar uma VPS na nuvem.
 
-No começo, eu tinha decidido usar a Hetzer por causa do seu custo-benefício, mas configurar uma conta foi um pesadelo, e o sistema deles simplesmente não quis funcionar
+No começo, eu tinha decidido usar a Hetzner por causa do seu custo-benefício, mas configurar uma conta foi um pesadelo, e o sistema deles simplesmente não quis funcionar
 na verificação da minha identidade. Acabei ficando com a DigitalOcean, já que eles têm um plano barato de 4$ (mais do que suficiente para um site), e um crédito grátis de 5$ para novas contas.
 No geral funciona bem e o painel deles é fácil de operar.
 
@@ -30,7 +30,7 @@ No geral funciona bem e o painel deles é fácil de operar.
 Depois que eu já tinha um VPS, o Ubuntu me pareceu a escolha lógica. Escolhi o 24.04, já que o 26.04 ainda não tinha recebido o primeiro point release, e eu não estava disposto a arriscar problemas de estabilidade, especialmente por causa do recém-chegado kernel 7.0.
 
 A primeira coisa que fiz foi instalar atualizações, e alterar o hostname para incluir meu domínio.
-Depois, adicionei um usuário não-root com `adduser` , e dei permissões sudo para ele com `usermod -aG sudo`.
+Depois, adicionei um usuário não-root com `adduser`, e dei permissões sudo para ele com `usermod -aG sudo`.
 Por fim, ajustei `/etc/ssh/sshd_config` para desativar o login root, além de forçar autenticação SSH baseada em chave.
 
 ## Adicionando DNS da Cloudflare
