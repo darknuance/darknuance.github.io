@@ -3,29 +3,24 @@ title = "Projetos"
 slug = "projects"
 +++
 
-Eu foco em projetos que resolvem problemas do mundo real ou aprofundam meu conhecimento de Linux, infraestrutura e fluxo de trabalho de desenvolvimento. Cada projeto inclui links para o código-fonte e um write-up técnico detalhado:
+Eu foco em projetos que resolvem problemas reais e me permitem aprofundar meu entendimento sobre software e nuvem.
 
-- Infraestrutura de Website Linux ([post do blog]({{< relref "posts/project-web-infrastructure.pt-br.md" >}}))
+#### Infraestrutura de Site em Linux ([post no blog]({{< relref "posts/project-web-infrastructure.md" >}}))
 
-   Site estático auto-hospedado implantado no Ubuntu para ganhar experiência prática com administração de sistemas linux e infraestrutura de produção.
-   - Feito com Hugo (sem Github Pages ou Netflify)
+   Meu site estático auto-hospedado anterior, implantado no Ubuntu:
+   - Feito com Hugo
    - Proxy reverso com Nginx
-   - DNS + TLS com Cloudflare
-   - Monitoramento de produção (planejado)
-   - Backups automatizados (planejados)
+   - DNS + TLS na Cloudflare
+   
+   Links: [configuração do backend](https://github.com/darknuance/sam-portfolio-config)
 
-   Links:
-   - [configuração do backend](https://github.com/darknuance/sam-portfolio-config)
-   - [arquivos hugo](https://github.com/darknuance/sam-portfolio-production)
+#### Setup de Homelab ([post do blog]({{< relref "posts/project-homelab.pt-br.md" >}}))
 
-- Setup de Homelab ([post do blog]({{< relref "posts/project-homelab.pt-br.md" >}}))
-
-   Servidor para uso doméstico feito com Debian e um notebook reaproveitado, para ganhar experiência prática com aplicativos úteis auto-hospedados.
-   - Aplicativos Docker com configurações do Compose
-   - DuckDNS para hospedar servidor de Minecraft
-   - Samba para armazenamento compartilhado em rede
+   Meu servidor doméstico anterior, montado com Debian em um notebook gamer:
+   - Apps no Docker com configurações do compose
+   - DuckDNS para hospedar Minecraft
+   - Samba para armazenamento compartilhado na rede
    - Cockpit para administração via painel web
-   - Tailscale para acesso seguro de fora da rede local
+   - Tailscale para acesso seguro de fora da LAN
 
-   Links:
-   - [arquivos do docker compose](https://github.com/darknuance/sam-homeserver-compose)
+   Links: [arquivos do docker compose](https://github.com/darknuance/sam-homeserver-compose)

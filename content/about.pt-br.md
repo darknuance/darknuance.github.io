@@ -6,30 +6,14 @@ aliases = ["sobre-mim", "conhecimentos"]
 author = "dark_nuance"
 +++
 
-Meu nome é Samuel Rodrigues (dark_nuance), e sou um aspirante de Engenharia Cloud. Nasci um pouco ao norte de Miami, Flórida (EUA), em uma família brasileira. Gosto de minimalismo, ferramentas eficientes e de aprender quebrando e consertando coisas na prática.
+Meu nome é Samuel Rodrigues. Eu nasci logo ao norte de Miami, na Flórida (EUA), em uma família brasileira. Gosto de minimalismo, ferramentas eficientes e de aprender na prática.
 
-Concluí o ensino médio, e atualmente estou aprimorando meus conhecimentos.
-Alguns destes conhecimentos incluem:
-- Linha de comando Linux
-- Ubuntu
-- Docker
+Estou prestes a entrar na faculdade como calouro e venho desenvolvendo minhas habilidades, que incluem:
+- Linux
 - Git
 - Homelabbing
+- Docker
 - DaVinci Resolve
-- Kuula360 Tours Virtuais
+- Kuula 360 Tours
 
-Também sou bilíngue, fluente em Inglês e Português.
-
-E claro, não posso terminar a página sem mencionar que sou um grande gamer...
-
-Meus jogos favoritos são:
-- The Witcher 3
-- Titanfall 2
-- Resident Evil Village
-- Hades
-- Shadow of the Tomb Raider
-
-
-### Sobre este site
-Configurei tudo aqui do zero usando um VPS da DigitalOcean rodando Ubuntu LTS, Nginx, Cloudflare DNS e [este tema Hugo](https://github.com/luizdepra/hugo-coder), criado por Luiz de Prá.
-Dê uma olhada no [post do blog]({{< relref "posts/project-web-infrastructure.md" >}}) onde explico em detalhes como fiz isso.
+Eu também sou bilíngue, fluente em Inglês e Português.

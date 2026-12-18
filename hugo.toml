@@ -26,7 +26,7 @@ author = "Samuel Rodrigues"
 # license = '<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA-4.0</a>'
 description = "Samuel Rodrigues's personal website"
 keywords = "blog,portfolio,personal"
-info = ["Student", "Aspiring Cloud Engineer"]
+info = ["Student"]
 avatarURL = "images/sam_pfp.png"
 #gravatar = "john.doe@example.com"
 dateFormat = "January 2, 2006"
@@ -212,9 +212,9 @@ title = "Samuel Rodrigues"
 
 [languages.pt-br.params]
 author = "Samuel Rodrigues"
-info = ["Estudante", "Aspirante a Engenharia Cloud"]
+info = ["Estudante"]
 description = "Site pessoal de Samuel Rodrigues"
-keywords = "blog,admin,pessoal"
+keywords = "blog,portfolio,pessoal"
 
 [[languages.pt-br.menu.main]]
 name = "Sobre"

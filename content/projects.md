@@ -3,29 +3,24 @@ title = "Projects"
 slug = "projects"
 +++
 
-I focus on projects that solve real world problems or deepen my knowledge of Linux, infrastructure, and development workflow. Each project includes source links and a detailed technical write-up:
+I focus on projects that solve real world problems and allow me to gain a deeper understanding of software and cloud.
 
-- Linux Website Infrastructure ([blog post]({{< relref "posts/project-web-infrastructure.md" >}}))
+#### Linux Website Infrastructure ([blog post]({{< relref "posts/project-web-infrastructure.md" >}}))
 
-	Self-hosted static website deployed on Ubuntu, to gain hands-on experience with linux system administration and production infrastructure.
-	- Built with Hugo (no Github Pages or Netflify)
-	- Reverse proxied with Nginx
-	- Cloudflare DNS + TLS
-	- Production monitoring (planned)
-	- Automated backups (planned)
+   My previous self-hosted static website deployed on Ubuntu:
+   - Built with Hugo
+   - Reverse proxied with Nginx
+   - Cloudflare DNS + TLS
 
-	Links:
-	- [backend config](https://github.com/darknuance/sam-portfolio-config)
-	- [hugo files](https://github.com/darknuance/sam-portfolio-production)
+   Links: [backend config](https://github.com/darknuance/sam-portfolio-config)
 
-- Homelab Setup ([blog post]({{< relref "posts/project-homelab.md" >}}))
+#### Homelab Setup ([blog post]({{< relref "posts/project-homelab.md" >}}))
 
-	Server for home use built with Debian and a repurposed laptop, to gain hands-on experience with useful self-hosted apps.
-	- Docker apps with compose configs
-	- DuckDNS for Minecraft hosting
-	- Samba for network shared storage
-	- Cockpit for web dashboard admin
-	- Tailscale for secure access from outside the LAN
+   My previous server for home use built with Debian from a gaming laptop:
+   - Docker apps with compose configs
+   - DuckDNS for Minecraft hosting
+   - Samba for network shared storage
+   - Cockpit for web dashboard admin
+   - Tailscale for secure access from outside the LAN
 
-	Links:
-	- [docker compose files](https://github.com/darknuance/sam-homeserver-compose)
+   Links: [docker compose files](https://github.com/darknuance/sam-homeserver-compose)

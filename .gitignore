@@ -16,4 +16,5 @@ bin-release/
 
 # Hugo
 public/
+resources/
 unused_posts/
