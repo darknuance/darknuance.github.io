@@ -26,7 +26,7 @@ It was through Apex that I got to know the masterpiece that Titanfall 2 is. I do
 The singleplayer is amazing, if only a bit short. But it is truly amazing, and I don't care what critics back then said; I personally think the campaign sets a benchmark for FPS games.
 They executed the "buddy" system well, and by the end of it you feel attached to your mech pal, BT-7274.
 
-![BT-7274](/images/games/BT-7274.png)
+![BT-7274](BT-7274.webp)
 
 The overarching story continuing from Titanfall 1 is also expanded, and you can clearly see where they took inspiration from: the American Revolution, Star Wars, Half-Life, and others.
 The thing about this game though is that people can love it for two different reasons: the story, and the multiplayer, which brings me to my next point: THE MULTIPLAYER.

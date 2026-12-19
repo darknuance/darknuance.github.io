@@ -25,7 +25,7 @@ It is a bit old by today's standards, but it still has some modest specs:
 
 ...and is more than enough for running software like Jellyfin, Samba, and Minecraft.
 
-![The laptop in question](/images/homelab/homelab_setup.jpg)
+![The laptop in question](homelab_setup.webp)
 The laptop in question.
 
 Now, the first thing was to choose an OS. For this project I originally pulled a lot of information from [Kalos's guide](https://chriskalos.notion.site/The-0-Home-Server-Written-Guide-5d5ff30f9bdd4dfbb9ce68f0d914f1f6#685e74e1db434bd9860278aec432fc34), and I had installed and setup everything on Ubuntu 24.04 LTS.
@@ -44,7 +44,7 @@ The first thing I did was to mount my external 1TB hard drive, which I was going
 I also set `HandleLidSwitch=ignore` inside `/etc/systemd/logind.conf` which again prevents laptop sleep when the lid is closed.
 
 
-![Debian in all its glory](/images/homelab/deb_fastfetch.jpg)
+![Debian in all its glory](deb_fastfetch.webp)
 Debian in all its glory.
 
 ## Part 2: Software & Configuration

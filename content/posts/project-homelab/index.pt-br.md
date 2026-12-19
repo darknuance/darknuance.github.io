@@ -25,7 +25,7 @@ Ele já é um pouco antigo pelos padrões de hoje, mas ainda tem especificaçõe
 
 ...e é mais do que suficiente para rodar softwares como Jellyfin, Samba e Minecraft.
 
-![O notebook em questão](/images/homelab/homelab_setup.jpg)
+![O notebook em questão](homelab_setup.webp)
 O notebook em questão.
 
 Bom, a primeira coisa foi escolher um sistema operacional. Para este projeto, originalmente tirei muitas informações do [guia do Kalos](https://chriskalos.notion.site/The-0-Home-Server-Written-Guide-5d5ff30f9bdd4dfbb9ce68f0d914f1f6#685e74e1db434bd9860278aec432fc34), e havia instalado e configurado tudo no Ubuntu 24.04 LTS.
@@ -44,7 +44,7 @@ Depois disso, garanti que o IP local do notebook estivesse devidamente reservado
 A primeira coisa que fiz foi montar meu HD externo de 1TB, que eu usaria para o Jellyfin. Depois, atualizei os pacotes do sistema e parti para a instalação dos softwares.
 Também defini `HandleLidSwitch=ignore` dentro de `/etc/systemd/logind.conf`, o que, novamente, impede que o notebook entre em suspensão quando a tampa é fechada.
 
-![Debian em toda a sua glória](/images/homelab/deb_fastfetch.jpg)
+![Debian em toda a sua glória](deb_fastfetch.webp)
 Debian em toda a sua glória.
 
 ## Parte 2: Software & Configuração

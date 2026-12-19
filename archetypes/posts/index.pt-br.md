@@ -1,0 +1,8 @@
++++
+authors = ["Samuel Rodrigues"]
+title = "{{ replace .File.ContentBaseName "-" " " | title }}"
+date = "{{ .Date }}"
+description = ""
+tags = []
+draft = true
++++
