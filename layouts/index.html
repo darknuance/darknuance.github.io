@@ -1,0 +1,13 @@
+{{ define "main" }}
+    {{ .Content }}
+
+    {{ $posts := where .Site.RegularPages "Section" "posts" }}
+    {{ with $posts }}
+        <h2>{{ if eq $.Site.Language.Lang "pt-br" }}Posts recentes{{ else }}Recent posts{{ end }}</h2>
+        <ul>
+        {{ range first 5 . }}
+            <li><span style="color: var(--muted);">{{ .Date.Format "2006-01-02" }}</span> — <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></li>
+        {{ end }}
+        </ul>
+    {{ end }}
+{{ end }}

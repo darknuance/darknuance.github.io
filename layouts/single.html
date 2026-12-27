@@ -1,0 +1,29 @@
+{{ define "main" }}
+    <header class="content__header">
+        <h1>{{ .Title | markdownify }}</h1>
+    </header>
+    <div class="content__body">
+        {{ .Content }}
+    </div>
+    <footer class="content__footer"></footer>
+{{ end }}
+
+{{ define "aside" }}
+    {{ if .Description }}<p>{{ .Description }}</p>{{ end }}
+    {{ $author := .Params.author }}
+    {{ if and (not $author) .Params.authors }}
+        {{ $author = delimit .Params.authors ", " }}
+    {{ end }}
+    {{ if or $author (not .Date.IsZero) }}
+        <p>
+            {{ if $author }}{{ if eq .Site.Language.Lang "pt-br" }}Por{{ else }}By{{ end }} {{ $author }}{{ if not .Date.IsZero }}, {{ end }}{{ end }}
+            {{ if not .Date.IsZero }}{{ .Date.Format "2006-01-02" }}{{ end }}
+        </p>
+    {{ end }}
+
+    {{ if and (.Params.toc) (.TableOfContents) }}
+        <hr>
+        {{ if eq .Site.Language.Lang "pt-br" }}Nesta página:{{ else }}On this page:{{ end }}
+        {{ .TableOfContents }}
+    {{ end }}
+{{ end }}

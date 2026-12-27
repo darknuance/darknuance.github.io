@@ -1,8 +1,9 @@
 baseURL = "https://samuelrodrigues.com/"
 title = "Samuel Rodrigues"
-theme = "hugo-coder"
+theme = "risotto"
 locale = "en-US"
 defaultContentLanguage = "en"
+copyright = "© 2026 Samuel Rodrigues"
 enableEmoji = true
 enableRobotsTXT = true
 enableGitInfo = true
@@ -12,11 +13,17 @@ pagerSize = 6
 
 [markup]
 [markup.highlight]
-noClasses = false
+noClasses = true
+style = "gruvbox"
 
 [markup.goldmark]
 [markup.goldmark.renderer]
 unsafe = false
+
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 3
+ordered = false
 
 [privacy]
 [privacy.youtube]
@@ -27,33 +34,33 @@ tag = "tags"
 author = "authors"
 
 [params]
-author = "Samuel Rodrigues"
-description = "Samuel Rodrigues's personal website"
-keywords = "blog,portfolio,personal"
-info = ["Student"]
-avatarURL = "images/sam_pfp.webp"
-images = ["images/sam_pfp.webp"]
-dateFormat = "January 2, 2006"
-since = 2026
-commit = "https://github.com/darknuance/darknuance.github.io/commit"
-rtl = false
-colorScheme = "auto"
-hideColorSchemeToggle = false
+noindex = false
 
-[[params.social]]
-name = "GitHub"
-icon = "fa-brands fa-github fa-2x"
-weight = 1
+[params.theme]
+palette = "gruvbox-dark"
+
+[params.about]
+title = "Samuel Rodrigues"
+description = "Student · Linux, homelabbing & systems."
+logo = "💻"
+
+[[params.socialLinks]]
+icon = "fa-brands fa-github"
+title = "GitHub"
 url = "https://github.com/darknuance/"
 
-[[params.social]]
-name = "LinkedIn"
-icon = "fa-brands fa-linkedin fa-2x"
-weight = 2
+[[params.socialLinks]]
+icon = "fa-brands fa-linkedin"
+title = "LinkedIn"
 url = "https://www.linkedin.com/in/samuel-rodrigues-62439b387/"
 
+[[params.socialLinks]]
+icon = "fa-solid fa-envelope"
+title = "Email"
+url = "mailto:contact@samuelrodrigues.com"
+
 [languages.en]
-label = ":us:"
+label = "en_US"
 
 [[languages.en.menu.main]]
 name = "About"
@@ -76,16 +83,14 @@ weight = 4
 url = "contact/"
 
 [languages.pt-br]
-label = ":brazil:"
+label = "pt_BR"
 locale = "pt-BR"
 title = "Samuel Rodrigues"
 
-[languages.pt-br.params]
-author = "Samuel Rodrigues"
-info = ["Estudante"]
-description = "Site pessoal de Samuel Rodrigues"
-keywords = "blog,portfolio,pessoal"
-dateFormat = ":date_long"
+[languages.pt-br.params.about]
+title = "Samuel Rodrigues"
+description = "Estudante · Linux, homelab & sistemas."
+logo = "💻"
 
 [[languages.pt-br.menu.main]]
 name = "Sobre"

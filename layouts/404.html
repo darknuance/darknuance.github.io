@@ -1,0 +1,12 @@
+{{ define "main" }}
+    <header class="content__header">
+        <h1>404</h1>
+    </header>
+    <div class="content__body">
+        {{ if eq .Site.Language.Lang "pt-br" }}
+            <p>Página não encontrada. <a href="{{ "" | absLangURL }}">Voltar ao início</a>.</p>
+        {{ else }}
+            <p>Page not found. <a href="{{ "" | absLangURL }}">Return home</a>.</p>
+        {{ end }}
+    </div>
+{{ end }}
