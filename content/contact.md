@@ -7,4 +7,4 @@ description = "Ways to get in touch with Samuel Rodrigues"
 Contact me at:
 
 - [Email](mailto:contact@samuelrodrigues.com) (contact@samuelrodrigues.com)
-- [Bluesky](https://bsky.app/profile/darknuance.bsky.social) (@darknuance.bsky.social)
+- [Bluesky](https://bsky.app/profile/samuelrodrigues.com) (@samuelrodrigues.com)

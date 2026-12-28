@@ -7,4 +7,4 @@ description = "Formas de entrar em contato com Samuel Rodrigues"
 Me contate por:
 
 - [Email](mailto:contact@samuelrodrigues.com) (contact@samuelrodrigues.com)
-- [Bluesky](https://bsky.app/profile/darknuance.bsky.social) (@darknuance.bsky.social)
+- [Bluesky](https://bsky.app/profile/samuelrodrigues.com) (@samuelrodrigues.com)
