@@ -21,7 +21,7 @@ It is a bit old by today's standards, but it still has some modest specs:
 - RAM: 16GB DDR4 2933MHz
 - Disk 1: NVMe SSD 240GB
 - Disk 2: Mounted External 1TB HDD
-- Nvidia GTX 1650 Ti (although I'm not using it here)
+- Nvidia GTX 1650 Ti (although I am not using it here)
 
 ...and is more than enough for running software like Jellyfin, Samba, and Minecraft.
 
@@ -61,7 +61,7 @@ Here is a basic list of the software I installed:
 I then enabled UFW with only the ports I needed open, such as 22 for SSH and 445 for Samba.
 Cockpit also allows me to have a panel where I can easily manage updates, check storage and performance metrics, as well as system logs.
 
-Let's quickly go over Samba: in the config file, I added the external drive from `/mnt` and configured the SMB share's name and path. Then, other devices in network can simply mount a network drive using the server's private IP and their file manager will show a new storage drive they can store files on. Very useful for example when I'm editing videos, and need to quickly show a pre-render to someone.
+Let's quickly go over Samba: in the config file, I added the external drive from `/mnt` and configured the SMB share's name and path. Then, other devices in network can simply mount a network drive using the server's private IP and their file manager will show a new storage drive they can store files on. Very useful for example when I am editing videos, and need to quickly show a pre-render to someone.
 It also allows me to easily add media to Jellyfin since I've mounted the media storage within the SMB path!
 
 # Part 3: Docker

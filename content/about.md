@@ -5,8 +5,23 @@ date = "2026-06-26"
 aliases = ["about-me", "skills"]
 +++
 
-My name is Samuel Rodrigues. I was born just north of Miami, Florida (USA) to a Brazilian family.
+My name is Samuel Rodrigues. I am 19, born just north of Miami, to a Brazilian family.
 
-I'm currently on a gap year and awaiting my entry to college in Fall of 2027, so I'm spending these free months learning Computer Science and Math.
+I am currently on my gap year and awaiting my entry to college in Fall of 2027, so I am spending these free months learning Computer Science and Math.
 
-I'm also fluent in both English and Portuguese!
+```markdown
+./interests
+- Weightlifting
+- Gaming
+- Coding
+- Eating sushi
+
+./skills
+- C
+- Linux
+- Video Editing
+
+./languages
+- English (US)
+- Portuguese (BR)
+```

@@ -21,6 +21,15 @@
         </p>
     {{ end }}
 
+    {{ with .GetTerms "tags" }}
+        <p>
+            {{- range $i, $t := . -}}
+                {{- if $i }} {{ end -}}
+                <a href="{{ $t.RelPermalink }}">#{{ $t.LinkTitle | lower }}</a>
+            {{- end -}}
+        </p>
+    {{ end }}
+
     {{ if and (.Params.toc) (.TableOfContents) }}
         <hr>
         {{ if eq .Site.Language.Lang "pt-br" }}Nesta página:{{ else }}On this page:{{ end }}

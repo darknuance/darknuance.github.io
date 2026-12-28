@@ -8,13 +8,10 @@ enableEmoji = true
 enableRobotsTXT = true
 enableGitInfo = true
 
-[pagination]
-pagerSize = 6
-
 [markup]
 [markup.highlight]
 noClasses = true
-style = "gruvbox"
+style = "monokai"
 
 [markup.goldmark]
 [markup.goldmark.renderer]
@@ -31,17 +28,17 @@ privacyEnhanced = true
 
 [taxonomies]
 tag = "tags"
-author = "authors"
 
 [params]
 noindex = false
+description = "Samuel Rodrigues's personal website"
 
 [params.theme]
-palette = "gruvbox-dark"
+palette = "tender"
 
 [params.about]
 title = "Samuel Rodrigues"
-description = "Software Engineering and DevOps"
+description = "Aspiring Software Engineer & DevOps"
 logo = "💻"
 
 [[params.socialLinks]]
@@ -92,9 +89,12 @@ label = "pt_BR"
 locale = "pt-BR"
 title = "Samuel Rodrigues"
 
+[languages.pt-br.params]
+description = "Site pessoal de Samuel Rodrigues"
+
 [languages.pt-br.params.about]
 title = "Samuel Rodrigues"
-description = "Software Engineering e DevOps"
+description = "Aspirante a Engenheiro de Software & DevOps"
 logo = "💻"
 
 [[languages.pt-br.menu.main]]

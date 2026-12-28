@@ -37,7 +37,7 @@ I think if Titanfall 2 hadn't fallen into obscurity, I'd certainly play it more.
 
 In an alternate universe, perhaps it would've beaten Call of Duty. It did at least in my heart.
 
-I'm not going to explain too much about the intricacies of the game itself, because I think it's something that should be experienced first-hand, but I do want to talk about the engine that the game runs on, since it's something that I love to nerd out on.
+I am not going to explain too much about the intricacies of the game itself, because I think it's something that should be experienced first-hand, but I do want to talk about the engine that the game runs on, since it's something that I love to nerd out on.
 
 The game runs on an improved version of the Titanfall 1 engine, which itself is essentially a modified-frankenstein-Portal-2-engine, also known as "Source 2011".
 

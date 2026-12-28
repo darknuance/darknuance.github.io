@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta charset="UTF-8"/>
 {{ if .Site.Params.noindex }}<meta name="robots" content="noindex" />{{ end }}
+<link rel="canonical" href="{{ .Permalink }}">
 <!-- FontAwesome <https://fontawesome.com/> -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <!-- risotto theme -->
@@ -42,15 +43,6 @@
 {{ with .OutputFormats.Get "rss" -}}
   {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
 {{ end }}
-<!-- OG meta properties -->
-<meta property="og:title" content="{{ with .Title }}{{ . }} &ndash; {{ end }}{{ .Site.Title }}" />
-<meta property="og:url" content="{{ .Page.Permalink }}" />
-{{ with .Description }}
-  <meta property="og:description" content="{{ . }}" />
-{{ else }}
-  {{ with .Site.Params.about }}
-    <meta property="og:description" content="{{ .description }}" />
-  {{ end }}
-{{ end }}
-{{ with .Site.Language.Locale }}<meta property="og:locale" content="{{ . }}" />{{ end }}
-{{ with .Site.Params.about }}{{ with .logo_image }}<meta property="og:image" content="{{ . | absURL }}" />{{ end }}{{ end }}
+<!-- OpenGraph & Twitter Cards -->
+{{ template "_internal/opengraph.html" . }}
+{{ template "_internal/twitter_cards.html" . }}

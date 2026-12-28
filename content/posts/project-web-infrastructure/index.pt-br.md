@@ -1,6 +1,6 @@
 +++
 authors = ["Samuel Rodrigues"]
-title = "Website self-host"
+title = "Website no GitHub Pages"
 date = "2026-06-27"
 description = "Como eu criei este website"
 tags = [

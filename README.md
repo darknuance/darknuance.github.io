@@ -1,4 +1,3 @@
-https://samuelrodrigues.com/
+This is my portfolio website. Access it at https://samuelrodrigues.com/
 
-This is my personal portfolio/blog site base, made with [risotto](https://github.com/joeroe/risotto) and hosted on GitHub Pages.
-It contains some info about me, my skills, as well as projects that I host.
+It is made with GitHub Pages and Hugo, using the [risotto](https://github.com/joeroe/risotto) theme.
