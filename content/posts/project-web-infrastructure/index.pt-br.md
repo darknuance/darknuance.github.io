@@ -4,10 +4,10 @@ title = "Website self-host"
 date = "2026-06-27"
 description = "Como eu criei este website"
 tags = [
-    "sysadmin",
-    "nginx",
+    "linux",
+    "ci-cd",
+    "github-pages",
     "cloudflare",
-    "ubuntu",
     "hugo",
 ]
 +++
