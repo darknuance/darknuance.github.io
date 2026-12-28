@@ -5,13 +5,8 @@ date = "2026-06-26"
 aliases = ["sobre-mim", "conhecimentos"]
 +++
 
-Meu nome é Samuel Rodrigues. Eu nasci logo ao norte de Miami, na Flórida (EUA), em uma família brasileira. Gosto de minimalismo, ferramentas eficientes e de aprender na prática.
+Meu nome é Samuel Rodrigues. Nasci logo ao norte de Miami, na Flórida (EUA), em uma família brasileira.
 
-Eu sou um estudante desenvolvendo minhas habilidades, que incluem:
-- Linux
-- Git
-- Homelabbing
-- Docker
-- Edição de Vídeo (DaVinci Resolve)
+Atualmente estou em um gap year aguardando minha entrada na faculdade no segundo semestre de 2027, então estou aproveitando esses meses livres para estudar Ciência da Computação e Matemática.
 
-Eu também sou bilíngue, fluente em Inglês e Português.
+Também sou fluente em inglês e português!

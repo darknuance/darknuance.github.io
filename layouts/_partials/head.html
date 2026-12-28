@@ -24,10 +24,12 @@
 {{ $p := . | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $p.RelPermalink }}" integrity="{{ $p.Data.Integrity }}">
 {{ end }}
-{{ $custom := resources.Get "css/custom.css" }}
-{{ with $custom }}
-{{ $c := . | minify | fingerprint }}
-<link rel="stylesheet" href="{{ $c.RelPermalink }}" integrity="{{ $c.Data.Integrity }}">
+{{ with resources.Get "css/custom.css" }}
+  {{ $c := . | minify }}
+  {{ if strings.TrimSpace $c.Content }}
+    {{ $c = $c | fingerprint }}
+    <link rel="stylesheet" href="{{ $c.RelPermalink }}" integrity="{{ $c.Data.Integrity }}">
+  {{ end }}
 {{ end }}
 <!-- favicon -->
 {{ if os.FileExists "static/favicon.svg" }}<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | absURL }}" sizes="any">{{ end }}
