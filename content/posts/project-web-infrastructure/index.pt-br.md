@@ -1,6 +1,6 @@
 +++
 authors = ["Samuel Rodrigues"]
-title = "Website em Self-Host"
+title = "Website self-host"
 date = "2026-06-27"
 description = "Como eu criei este website"
 tags = [
