@@ -6,6 +6,5 @@ description = "Formas de entrar em contato com Samuel Rodrigues"
 
 Me contate por:
 
-- contact@samuelrodrigues.com
-- [GitHub](https://github.com/darknuance)
-- [LinkedIn](https://www.linkedin.com/in/samuel-rodrigues-62439b387/)
+- [Email](mailto:contact@samuelrodrigues.com) (contact@samuelrodrigues.com)
+- [Bluesky](https://bsky.app/profile/darknuance.bsky.social) (@darknuance.bsky.social)

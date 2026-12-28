@@ -1,6 +1,6 @@
 +++
 authors = ["Samuel Rodrigues"]
-title = "Laptop Homelab"
+title = "Homelab made from a gaming laptop"
 date = "2026-06-30"
 description = "How I created a home server for free"
 tags = [
@@ -13,7 +13,7 @@ tags = [
 +++
 
 
-## Part 1: Hardware & Setup
+# Part 1: Hardware & Setup
 For my second project I'll showcase my homelab. It uses my old gaming laptop that was lying around, which prompted me to give it a new purpose.
 
 It is a bit old by today's standards, but it still has some modest specs:
@@ -47,7 +47,7 @@ I also set `HandleLidSwitch=ignore` inside `/etc/systemd/logind.conf` which agai
 ![Debian in all its glory](deb_fastfetch.webp)
 Debian in all its glory.
 
-## Part 2: Software & Configuration
+# Part 2: Software & Configuration
 Here is a basic list of the software I installed:
 - Samba (for creating network volumes)
 - Docker Engine (from their own repo)
@@ -64,7 +64,7 @@ Cockpit also allows me to have a panel where I can easily manage updates, check 
 Let's quickly go over Samba: in the config file, I added the external drive from `/mnt` and configured the SMB share's name and path. Then, other devices in network can simply mount a network drive using the server's private IP and their file manager will show a new storage drive they can store files on. Very useful for example when I'm editing videos, and need to quickly show a pre-render to someone.
 It also allows me to easily add media to Jellyfin since I've mounted the media storage within the SMB path!
 
-## Part 3: Docker
+# Part 3: Docker
 Now, what about Jellyfin & Crafty? Instead of installing them bare-metal, I went with their official docker images.
 
 Here's the basic workflow:

@@ -41,7 +41,7 @@ palette = "gruvbox-dark"
 
 [params.about]
 title = "Samuel Rodrigues"
-description = "Student · Linux, homelabbing & systems."
+description = "Software Engineering and DevOps"
 logo = "💻"
 
 [[params.socialLinks]]
@@ -53,6 +53,11 @@ url = "https://github.com/darknuance/"
 icon = "fa-brands fa-linkedin"
 title = "LinkedIn"
 url = "https://www.linkedin.com/in/samuel-rodrigues-62439b387/"
+
+[[params.socialLinks]]
+icon = "fa-brands fa-bluesky"
+title = "Bluesky"
+url = "https://bsky.app/profile/darknuance.bsky.social"
 
 [[params.socialLinks]]
 icon = "fa-solid fa-envelope"
@@ -89,7 +94,7 @@ title = "Samuel Rodrigues"
 
 [languages.pt-br.params.about]
 title = "Samuel Rodrigues"
-description = "Estudante · Linux, homelab & sistemas."
+description = "Software Engineering e DevOps"
 logo = "💻"
 
 [[languages.pt-br.menu.main]]

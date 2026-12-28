@@ -17,7 +17,7 @@ Eu tinha originalmente decidido configurar uma página web do zero para aprender
 Este é um projeto prático para me forçar a ficar preso em problemas e solucioná-los.
 Aqui estão alguns dos problemas que encontrei e como os resolvi:
 
-## Onde hospedar o website
+# Onde hospedar o website
 Eu tenho outro projeto em que reaproveito meu antigo laptop gamer como um homelab, mas não é isso que está sendo usado aqui.
 Eu sabia que, para um site voltado ao público, eu queria algo isolado e mais confiável do que um dispositivo doméstico (que depende da estabilidade da minha eletricidade e conexão de internet),
 então decidi usar uma VPS na nuvem.
@@ -26,19 +26,19 @@ No começo, eu tinha decidido usar a Hetzner por causa do seu custo-benefício, 
 na verificação da minha identidade. Acabei ficando com a DigitalOcean, já que eles têm um plano barato de 4$ (mais do que suficiente para um site), e um crédito grátis de 5$ para novas contas.
 No geral funciona bem e o painel deles é fácil de operar.
 
-## Protegendo meu host
+# Protegendo meu host
 Depois que eu já tinha um VPS, o Ubuntu me pareceu a escolha lógica. Escolhi o 24.04, já que o 26.04 ainda não tinha recebido o primeiro point release, e eu não estava disposto a arriscar problemas de estabilidade, especialmente por causa do recém-chegado kernel 7.0.
 
 A primeira coisa que fiz foi instalar atualizações, e alterar o hostname para incluir meu domínio.
 Depois, adicionei um usuário não-root com `adduser`, e dei permissões sudo para ele com `usermod -aG sudo`.
 Por fim, ajustei `/etc/ssh/sshd_config` para desativar o login root, além de forçar autenticação SSH baseada em chave.
 
-## Adicionando DNS da Cloudflare
+# Adicionando DNS da Cloudflare
 Depois que o servidor estava estável e protegido, adicionei meu domínio samuelrodrigues.com à minha conta cloudflare para configurar registros DNS para o IP do meu servidor.
 Cloudflare foi a escolha óbvia aqui porque o plano gratuito deles é notavelmente generoso, com HTTPS automático e ótimo desempenho.
 Criei um registro A para o endereço IPv4 do meu servidor, um registro AAAA para o IPv6, e um CNAME para www.samuelrodrigues.com, ativando o proxy para os três.
 
-## Fazendo o Nginx funcionar com SSL
+# Fazendo o Nginx funcionar com SSL
 Esta foi uma das partes em que tive mais dificuldade. Consegui eventualmente entender tudo através de um [post-guia da DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-host-a-website-using-cloudflare-and-nginx-on-ubuntu-22-04) e da [documentação](https://developers.cloudflare.com/ssl/origin-configuration/origin-ca/) da Cloudflare.
 Basicamente, uma configuração do Nginx com o domínio como nome precisa ser criada dentro de `/etc/nginx/sites-available/`, e ter um link simbólico para `/etc/nginx/sites-enabled/`.
 Dentro, a sintaxe será algo parecido com isto:
@@ -75,7 +75,7 @@ server {
 }
 ```
 
-## Criando o conteúdo do site
+# Criando o conteúdo do site
 Então minha infraestrutura básica estava funcionando, protegida, e devidamente configurada. Eu já tinha uma página HTML vibe-coded como placeholder, mas sabia que precisava fazer melhor.
 Meu objetivo era evitar gastar tempo aprendendo desenvolvimento de web stack, já que isso não está dentro do meu escopo. Ao mesmo tempo, eu queria algo eficiente e seguro; então escolhi [Hugo](https://gohugo.io/).
 

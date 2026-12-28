@@ -1,6 +1,6 @@
 +++
 authors = ["Samuel Rodrigues"]
-title = "Homelab com Notebook"
+title = "Homelab feito com um laptop gamer"
 date = "2026-06-30"
 description = "Como eu criei um servidor doméstico sem gastar nada"
 tags = [
@@ -13,7 +13,7 @@ tags = [
 +++
 
 
-## Parte 1: Hardware & Configuração
+# Parte 1: Hardware & Configuração
 Para o meu segundo projeto, vou mostrar meu homelab. Ele usa meu antigo notebook gamer que estava parado, o que me levou a dar uma nova utilidade para ele.
 
 Ele já é um pouco antigo pelos padrões de hoje, mas ainda tem especificações razoáveis:
@@ -47,7 +47,7 @@ Também defini `HandleLidSwitch=ignore` dentro de `/etc/systemd/logind.conf`, o 
 ![Debian em toda a sua glória](deb_fastfetch.webp)
 Debian em toda a sua glória.
 
-## Parte 2: Software & Configuração
+# Parte 2: Software & Configuração
 Aqui está uma lista básica dos softwares que instalei:
 - Samba (para criar volumes de rede)
 - Docker Engine (a partir do repositório oficial deles)
@@ -64,7 +64,7 @@ O Cockpit também me dá acesso a um painel onde consigo gerenciar atualizaçõe
 Vamos passar rapidamente pelo Samba: no arquivo de configuração, adicionei o disco externo a partir de `/mnt` e configurei o nome e o caminho do compartilhamento SMB. Depois disso, outros dispositivos na rede podem simplesmente montar uma unidade de rede usando o IP privado do servidor, e o gerenciador de arquivos deles exibirá uma nova unidade de armazenamento onde poderão guardar arquivos. Isso é muito útil, por exemplo, quando estou editando vídeos e preciso mostrar rapidamente uma pré-renderização para alguém.
 Também me permite adicionar mídia ao Jellyfin com facilidade, já que montei o armazenamento de mídia dentro do caminho SMB!
 
-## Parte 3: Docker
+# Parte 3: Docker
 Agora, e quanto ao Jellyfin & Crafty? Em vez de instalá-los diretamente no sistema, optei pelas imagens Docker oficiais de ambos.
 
 Este é o fluxo de trabalho básico:
