@@ -7,20 +7,12 @@
         {{- $pageName = .Name -}}
       {{- end -}}
     {{- end -}}
-    {{- if not $pageName -}}
-      {{- if .IsHome -}}
-        {{- $pageName = "home" -}}
-      {{- else if .File -}}
-        {{- $pageName = .File.ContentBaseName -}}
-      {{- else if .Data.Term -}}
-        {{- $pageName = .Data.Term -}}
-      {{- else if .Section -}}
-        {{- $pageName = .Section -}}
+    {{- range .Page.AllTranslations -}}
+      {{- if eq $currentPage.Lang .Lang -}}
+        <br/><span class="active">$ echo $LANG<br/><b>{{ .Language.Label }}</b></span><br/>
+      {{- else -}}
+        <br/><a href="{{ .Permalink }}">export LANG={{ .Language.Label }}; ./{{ $pageName }}</a><br/>
       {{- end -}}
-    {{- end -}}
-    <br/><span class="active">$ echo $LANG<br/><b>{{ .Language.Label }}</b></span><br/>
-    {{- range .Page.Translations -}}
-      <br/><a href="{{ .Permalink }}">export LANG={{ .Language.Label }}; ./{{ $pageName }}</a><br/>
     {{- end -}}
 </p>
 <br /><br />
